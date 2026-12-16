@@ -1,6 +1,5 @@
 # Weekly mirror of the canonical dataset files from the live site. Runs Monday
-# 19:00 UTC — after outerspacetrip.com's Monday price re-verification has
-# deployed, so the mirror picks up the fresh week.
+# 19:00 UTC.
 # Self-contained: uses the data repo's own GITHUB_TOKEN, no cross-repo secrets.
 name: Refresh datasets from live site
 on:
@@ -13,7 +12,7 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Pull latest datasets
         run: |
           set -e

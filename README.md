@@ -48,4 +48,4 @@ Citable archive: DOI **[10.5281/zenodo.21876742](https://doi.org/10.5281/zenodo.
 This repository contains the datasets, their license, and the refresh workflow —
 nothing else, ever.
 
-Questions or corrections: rob@outerspacetrip.com
+Questions or corrections: inquiries@outerspacetrip.com
